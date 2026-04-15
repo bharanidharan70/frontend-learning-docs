@@ -1,0 +1,63 @@
+main:
+  - title: "Home"
+    url: /
+
+  - title: "HTML"
+    url: /html/
+
+  - title: "CSS"
+    url: /css/
+
+  - title: "JavaScript"
+    url: /js/
+
+  - title: "Bootstrap"
+    url: /bootstrap/
+  
+  - title: "Blog"
+    url: /2026/04/10/my-project/
+
+docs:
+  - title: "Frontend Docs"
+    children:
+      - title: "HTML"
+        url: /html/
+      - title: "CSS"
+        url: /css/
+      - title: "JavaScript"
+        url: /js/
+      - title: "Bootstrap"
+        url: /bootstrap/
+      
+      
+  - title: "🔗 References"
+    children:
+       - title: "MDN Web Docs"
+         url: https://developer.mozilla.org/
+
+       - title: "W3Schools"
+         url: https://www.w3schools.com/
+
+       - title: "FreeCodeCamp"
+         url: https://www.freecodecamp.org/
+
+       - title: "CSS Tricks"
+         url: https://css-tricks.com/
+
+       - title: "JavaScript Info"
+         url: https://javascript.info/
+
+       - title: "Bootstrap Official"
+         url: https://getbootstrap.com/
+
+       - title: "Can I Use"
+         url: https://caniuse.com/
+
+       - title: "Frontend Mentor"
+         url: https://www.frontendmentor.io/
+
+       - title: "Stack Overflow"
+         url: https://stackoverflow.com/
+
+       - title: "GitHub"
+         url: https://github.com/
